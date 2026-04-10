@@ -1,0 +1,22 @@
+car/**/*.cache
+
+logs/
+*.log
+
+tmp/
+temp/
+*.tmp
+*.temp
+
+.vscode/  # VS Code（如需共享配置，可删除此行）
+
+.env
+.env.local
+.env.*.local
+
+notes/
+
+program.md
+car/
+
+
